@@ -1,0 +1,33 @@
+English guide — NET MASTER BLUE 1.0.0
+============================================================
+1) Install on a phone (the most important next step)
+- Copy APK/netmasterblue-1.0.0-release.apk to an Android 7.0+ phone and install it (allow "install unknown apps").
+- This build has NOT been run on a real phone or emulator by whoever produced it; only automated tests, APK inspection and a reproducible rebuild were done. Please test on a real device. If the app stays on the loading screen or shows an error, send a screenshot of the status screen (stage, error, WebView version, screen size).
+- The Wi-Fi Analyzer asks for the Location permission (an Android requirement to read the Wi-Fi name and scan); everything else works without it.
+
+2) Upload to Cafe Bazaar (developer panel) — general steps; the panel UI may change
+- Add a new app, upload the signed APK. Persian name "نت مستر", English name "NET MASTER BLUE"; copy the other fields from STORE_TEXTS.txt.
+- Icon: Logo_512.png. Images: Screenshots/fa (and en if wanted), 1600x900. Choose the age rating yourself; suggested category: Tools.
+- Paste the reviewer note from STORE_TEXTS.txt.
+- Publication takes up to 3 business days after each submission (Thursday/Friday are not business days); messages arrive at your developer e-mail.
+- The "must not be signed with a debug key" error should not appear: the APK is signed with a dedicated release key (Owner: CN=Hamid Yarali). Check with: apksigner verify --print-certs.
+
+3) Myket
+- Add the app in the Myket panel and upload the same APK; reuse the names, descriptions and images from this package. I do not know Myket's exact field limits; shorten texts if the panel complains.
+
+4) Signing key (very important)
+- The Keystore folder is for you only. Never put it on GitHub or any public place; keep several backups. Losing it means you can never publish an update.
+- The key was generated in a cloud environment. To have a key that only exists on your own computer, before the first publication run:
+  cd Source && scripts/make-keystore.sh && node scripts/build-apk.mjs   (on Windows use WSL or Git Bash)
+- For every update raise "version" in Source/package.json (versionCode follows) and sign with the same key.
+
+5) Rebuilding
+- Requirements and commands: Source/docs/BUILD_GUIDE.md. Three ways: offline build (run and tested), GitHub Actions and Android Studio (written, not run). No AAB was produced here; the GitHub workflow builds it.
+
+6) Limitations
+- Home latency is measured over HTTPS; ping/traceroute depend on the system ping tool.
+- Per-app traffic, PDF/PNG export, a PRO tier/ads, Wi-Fi location notes etc. are not in this version (full list: Source/docs/FEATURES.md).
+- Store images are simulations (real app UI with sample data), not photos of a physical phone.
+
+7) GitHub
+- Unzip NetMasterBlue_GitHub.zip into your repository (bilingual README.md, screenshots, source, workflow). Upload the APK under Releases.

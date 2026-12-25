@@ -1,0 +1,132 @@
+=====================================================================
+NET MASTER BLUE - متن‌های استوری کافه‌بازار و مایکت  (یک فایل متنی)
+Cafe Bazaar & Myket store texts (single text file)
+=====================================================================
+نکته: نام برنامه نباید قیمت، امتیاز، ایموجی یا نماد داشته باشد. این متن‌ها طبق همین قانون نوشته شده‌اند.
+حد دقیق طول «توضیحات کوتاه» در بازار را من نمی‌دانم؛ متن‌های کوتاه حدود ۷۰ نویسه‌اند. اگر فرم بازار خطا داد، کوتاه‌تر کنید.
+
+---------------------------------------------------------------------
+نام فارسی برنامه
+---------------------------------------------------------------------
+نت مستر
+
+---------------------------------------------------------------------
+نام انگلیسی برنامه
+---------------------------------------------------------------------
+NET MASTER BLUE
+
+---------------------------------------------------------------------
+توضیحات کوتاه فارسی
+---------------------------------------------------------------------
+ابزار جامع شبکه: تست سرعت، Wi-Fi، DNS، پینگ و محاسبات IP
+
+---------------------------------------------------------------------
+توضیحات کوتاه انگلیسی (Short description - English)
+---------------------------------------------------------------------
+All-in-one network toolkit: speed test, Wi-Fi, DNS, ping, subnets
+
+---------------------------------------------------------------------
+توضیحات فارسی (کامل)
+---------------------------------------------------------------------
+نت مستر یک جعبه‌ابزار کامل برای بررسی، عیب‌یابی و یادگیری شبکه است؛ مناسب کاربران عادی، دانشجویان شبکه، مدیران سیستم و برنامه‌نویسان. رابط برنامه فارسی و انگلیسی است و تم روشن، تیره و Deep Navy دارد.
+
+امکانات:
+• تست سرعت اینترنت با گیج زنده: دانلود، آپلود، تأخیر، جیتر و افت بسته. مصرف تقریبی داده قبل از تست نمایش داده می‌شود و سقف مصرف قابل تنظیم است. سرور تست: Cloudflare.
+• مرکز اطلاعات شبکه: نوع اتصال، IPv4/IPv6، Gateway، DNS، Subnet Mask، وضعیت VPN، Private DNS، Metered و پورتال ورود. فیلدهایی که اندروید در دسترس نمی‌گذارد به‌صورت «محدود» یا «نامشخص» نشان داده می‌شوند، نه با داده ساختگی.
+• آنالیزور Wi-Fi: قدرت سیگنال لحظه‌ای، فرکانس و کانال، اسکن شبکه‌های اطراف، نمودار کانال‌ها، پیشنهاد کانال کم‌تراکم و شاخص کیفیت Wi-Fi.
+• پینگ پیشرفته (ICMP واقعی)، حالت پیوسته با هشدار قطعی و مقایسهٔ چند مقصد.
+• Traceroute با نمایش IP و نام هر hop.
+• ابزارهای DNS: Lookup برای A/AAAA/CNAME/MX/NS/TXT/SOA/CAA/SRV/PTR، مقایسهٔ Resolverها، بنچمارک، بررسی DNS-over-HTTPS و DNS-over-TLS و راهنمای تنظیم Private DNS.
+• ماشین‌حساب IPv4، IPv6، Subnet، VLSM، تبدیل مبناها، تحلیل MAC و محاسبات MTU/MSS و زمان انتقال (کاملاً آفلاین).
+• کشف دستگاه‌های شبکهٔ محلی (فقط در محدودهٔ مجاز و با تأیید شما) و بررسی اتصال پورت.
+• عیب‌یابی هوشمند اینترنت با گزارش مرحله‌به‌مرحله و پایگاه راهنمای آفلاین.
+• بازرس TLS/HTTPS: زنجیرهٔ گواهی، تاریخ انقضا و تطابق نام دامنه.
+• پایش لحظه‌ای ترافیک و تاریخچهٔ اتصال.
+• طراح نقشهٔ شبکه با الگوهای آماده.
+• مرکز آموزش شبکه (درس، آزمون و فلش‌کارت) و چک‌لیست امنیت روتر.
+• گزارش‌ها با خروجی TXT، CSV و JSON و امکان حذف اطلاعات خصوصی.
+
+حریم خصوصی و شفافیت:
+• بدون تبلیغ، بدون خرید درون‌برنامه‌ای، بدون حساب کاربری و بدون ردیاب.
+• تاریخچه و تنظیمات فقط روی دستگاه شما می‌مانند.
+• ابزارهای محلی (ماشین‌حساب‌ها، آموزش، نقشه) بدون اینترنت کار می‌کنند. ابزارهایی که ذاتاً آنلاین‌اند (تست سرعت، DNS-over-HTTPS، IP عمومی) فقط وقتی خودتان اجرا کنید به سرورهای عمومی (Cloudflare، Google، و Quad9 برای آزمون DoT) یا مقصدی که خودتان وارد کرده‌اید درخواست می‌فرستند.
+• مجوزها: اینترنت، وضعیت شبکه و Wi-Fi، و موقعیت مکانی (فقط برای اینکه اندروید اجازهٔ دیدن نام Wi-Fi و اسکن بدهد؛ موقعیت شما استفاده یا ذخیره نمی‌شود).
+• اسکن شبکه و بررسی پورت فقط پس از تأیید شما، با نرخ محدود و فقط برای شبکه‌های مجاز؛ هیچ حمله، اکسپلویت یا حدس رمزی در برنامه نیست.
+
+محدودیت‌ها: تأخیر صفحهٔ اصلی با HTTPS اندازه‌گیری می‌شود. پینگ و Traceroute به ابزار سیستم متکی‌اند و ممکن است روی بعضی دستگاه‌ها مسدود باشند. پایش مصرف هر برنامه و خروجی PDF در این نسخه نیست.
+
+نیازمندی: اندروید ۷.۰ یا بالاتر.
+سازندگان: حمید یارعلی و حامد یارعلی
+
+---------------------------------------------------------------------
+توضیحات انگلیسی (Full description - English)
+---------------------------------------------------------------------
+NET MASTER BLUE is a complete toolkit to inspect, troubleshoot and learn networking - for everyday users, networking students, system administrators and developers. The interface is available in Persian and English with Light, Dark and Deep Navy themes.
+
+Features:
+- Internet speed test with a live gauge: download, upload, latency, jitter and packet loss. Estimated data usage is shown before every test and the cap is configurable. Test server: Cloudflare.
+- Network Information Center: connection type, IPv4/IPv6, gateway, DNS, subnet mask, VPN status, Private DNS, metered and captive-portal state. Fields Android does not expose are shown as "Restricted" or "Unknown" - never filled with fake data.
+- Wi-Fi Analyzer: live signal strength, frequency and channel, nearby-network scan, channel graph, least-congested-channel hint and a Wi-Fi quality score.
+- Advanced ping (real ICMP), continuous mode with outage alerts and multi-target comparison.
+- Traceroute with IP and host name per hop.
+- DNS tools: lookup for A/AAAA/CNAME/MX/NS/TXT/SOA/CAA/SRV/PTR, resolver comparison, benchmark, DNS-over-HTTPS and DNS-over-TLS inspection and a Private DNS setup guide.
+- IPv4, IPv6, subnet and VLSM calculators, base converter, MAC analyzer, MTU/MSS and transfer-time calculators (fully offline).
+- Authorised LAN device discovery (only in the range you choose, after your confirmation) and TCP port checks.
+- Smart internet diagnosis with a step-by-step report and an offline help base.
+- TLS/HTTPS inspector: certificate chain, expiry and hostname match.
+- Real-time traffic monitor and connection history.
+- Network topology designer with ready-made templates.
+- Network learning center (lessons, quiz, flashcards) and a router security checklist.
+- Reports exported as TXT, CSV and JSON, with an option to hide private information.
+
+Privacy and transparency:
+- No ads, no in-app purchases, no accounts, no trackers.
+- History and settings stay on your device.
+- Local tools (calculators, learning, topology) work offline. Inherently online tools (speed test, DNS-over-HTTPS, public IP) contact public servers (Cloudflare, Google, and Quad9 for the DoT test) or targets you enter, only when you run them.
+- Permissions: Internet, network state and Wi-Fi state, and Location (only because Android requires it to reveal the Wi-Fi name and scan results; your location is neither used nor stored).
+- Network discovery and port checks run only after your confirmation, rate-limited and for authorised networks only. The app contains no attacks, exploits or password guessing.
+
+Limitations: the Home screen measures latency over HTTPS. Ping and Traceroute rely on the system ping tool and may be blocked on some devices. Per-app usage monitoring and PDF export are not included in this version.
+
+Requires Android 7.0 or later.
+Developers: Hamid Yarali & Hamed Yarali
+
+---------------------------------------------------------------------
+یادداشت برای بررسی‌کنندهٔ بازار / Note for the store reviewer
+---------------------------------------------------------------------
+فارسی:
+- نام بسته: com.hamidyarali.netmasterblue | نسخه 1.0.0 | versionCode 10000 | minSdk 24 | targetSdk 34
+- APK با کلید ریلیز اختصاصی امضا شده است (Owner: CN=Hamid Yarali, OU=NET MASTER BLUE, O=Hamid Yarali)؛ امضای v1+v2+v3؛ کلید دیباگ استفاده نشده است.
+- مجوزها: INTERNET، ACCESS_NETWORK_STATE، ACCESS_WIFI_STATE، CHANGE_WIFI_STATE (درخواست تازه‌سازی اسکن Wi-Fi)، ACCESS_FINE_LOCATION (الزام اندروید برای خواندن نام Wi-Fi و نتایج اسکن؛ فقط هنگام باز کردن آنالیزور Wi-Fi و پس از توضیح، درخواست می‌شود؛ بدون آن بقیهٔ برنامه کار می‌کند).
+- بدون تبلیغ، بدون خرید درون‌برنامه‌ای، بدون جمع‌آوری یا ارسال داده توسط توسعه‌دهنده. درخواست‌های شبکه فقط با اجرای ابزار توسط کاربر ارسال می‌شود: Cloudflare (تست سرعت، IP عمومی)، Cloudflare/Google (DNS-over-HTTPS)، Quad9 (فقط آزمون اتصال DoT)، example.com (عیب‌یابی/نمونه TLS) یا مقصدی که کاربر وارد کرده است.
+- محتوا، لوگو و تصاویر کاملاً اورجینال هستند؛ فونت Vazirmatn با مجوز SIL OFL 1.1.
+- تست سریع: برنامه را باز کنید ← «شروع تست»؛ تب «ابزارها» ← «IP و ساب‌نت» (بدون اینترنت)؛ «آنالیزور Wi-Fi» ← اجازهٔ موقعیت ← اسکن.
+- برنامه شبکه‌ها را بدون اجازهٔ کاربر اسکن نمی‌کند و ابزار حمله ندارد.
+- تصاویر استوری شبیه‌سازی‌شده از رابط واقعی برنامه‌اند (نه عکس از گوشی).
+
+English:
+- Package com.hamidyarali.netmasterblue | version 1.0.0 | versionCode 10000 | minSdk 24 | targetSdk 34
+- Signed with a dedicated release key (Owner: CN=Hamid Yarali, OU=NET MASTER BLUE, O=Hamid Yarali); v1+v2+v3 signatures; no debug key.
+- Permissions: INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE, CHANGE_WIFI_STATE (refresh Wi-Fi scan), ACCESS_FINE_LOCATION (Android requirement to read the Wi-Fi name and scan results; requested only when opening the Wi-Fi Analyzer, after an explanation; the rest of the app works without it).
+- No ads, no in-app purchases, no data collected or sent by the developer. Network requests are sent only when the user runs a tool: Cloudflare (speed test, public IP), Cloudflare/Google (DNS-over-HTTPS), Quad9 (DoT reachability test only), example.com (diagnosis TLS sample) or a target the user enters.
+- Original content, logo and images; Vazirmatn font under SIL OFL 1.1.
+- Quick test: open the app -> "Start test"; Tools -> "IP & Subnet" (works offline); Wi-Fi Analyzer -> allow location -> Scan.
+- The app never scans networks without user confirmation and has no attack tooling.
+- Store images are simulations rendered from the real app UI (not photos of a physical phone).
+
+---------------------------------------------------------------------
+پیشنهاد دسته‌بندی / Suggested category
+---------------------------------------------------------------------
+ابزارها (Tools) - Utilities. رده‌بندی سنی را خودتان در پنل انتخاب کنید.
+
+---------------------------------------------------------------------
+تصاویر / Images
+---------------------------------------------------------------------
+پوشهٔ Screenshots/fa و Screenshots/en: هرکدام ۹ تصویر 1600x900 (افقی). لوگو: Logo_512.png (512x512) و Logo_1024.png.
+
+---------------------------------------------------------------------
+قوانین بازار (یادآوری) / Market rules reminder
+---------------------------------------------------------------------
+- انتشار تا حداکثر ۳ روز کاری پس از هر ارسال انجام می‌شود (پنجشنبه و جمعه روز کاری نیست).
+- پیام‌های بررسی به ایمیل ثبت‌نام توسعه‌دهنده می‌آید.
+- برای هر آپدیت، versionCode باید بالاتر باشد و با همان کلید امضا شود.
