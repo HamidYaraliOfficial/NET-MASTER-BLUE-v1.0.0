@@ -1,0 +1,16 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Hamid Yarali, OU=NET MASTER BLUE, O=Hamid Yarali, C=IR
+Signer #1 certificate SHA-256 digest: d1e44c9185ec67af0cece2e5be79c6a5d711ad934d098df0b1f63c3e88343270
+Signer #1 certificate SHA-1 digest: dada91ba51503e2c1ddbbb6b14a07a75b642cfdb
+Signer #1 certificate MD5 digest: 192452af8d7cb28d77fc6d29b13f1b2f
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 4096
+Signer #1 public key SHA-256 digest: 86fd9b0db10d84e444d3362ce79dd6ab2997a122b0ec97483d1ca40c362172e7
+Signer #1 public key SHA-1 digest: eb7a5755ca1aacc5d05632675e9bf7d5c702407f
+Signer #1 public key MD5 digest: 1aed9bc98c84ed9817d9c2f549c8976d
