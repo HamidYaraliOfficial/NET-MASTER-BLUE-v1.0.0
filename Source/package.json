@@ -1,0 +1,15 @@
+{
+  "name": "net-master-blue",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "NET MASTER BLUE - network toolkit for Android (WebView shell + Java bridge)",
+  "author": "Hamid Yarali & Hamed Yarali",
+  "license": "MIT",
+  "scripts": {
+    "bundle": "node scripts/bundle.mjs",
+    "test": "node tests/netmath.test.mjs",
+    "build:apk": "node scripts/build-apk.mjs"
+  },
+  "devDependencies": { "esbuild": "0.24.2", "es-check": "7.2.1", "vazirmatn": "33.0.3" }
+}

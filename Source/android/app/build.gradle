@@ -1,0 +1,54 @@
+plugins { id 'com.android.application' }
+
+import groovy.json.JsonSlurper
+// version comes from package.json: versionCode = major*10000 + minor*100 + patch
+def pkg = new JsonSlurper().parse(file('../../package.json'))
+def (maj, min, pat) = pkg.version.tokenize('.').collect { it as int }
+
+// android/keystore.properties (git-ignored): storeFile, storePassword, keyAlias, keyPassword
+def ksFile = rootProject.file('keystore.properties')
+def ksProps = new Properties()
+if (ksFile.exists()) ksFile.withInputStream { ksProps.load(it) }
+
+android {
+    namespace 'com.hamidyarali.netmasterblue'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.hamidyarali.netmasterblue'
+        minSdk 24
+        targetSdk 34
+        versionCode maj * 10000 + min * 100 + pat
+        versionName pkg.version
+    }
+    signingConfigs {
+        release {
+            if (ksProps['storeFile']) {
+                storeFile file(ksProps['storeFile'])
+                storePassword ksProps['storePassword']
+                keyAlias ksProps['keyAlias']
+                keyPassword ksProps['keyPassword']
+                enableV1Signing true
+                enableV2Signing true
+                enableV3Signing true
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.release   // no fallback to the debug key, on purpose
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+// Refuse release builds without our own release key (Cafe Bazaar rejects "Android Debug" certificates)
+gradle.taskGraph.whenReady { graph ->
+    def wantsRelease = graph.allTasks.any { it.name =~ /^(assemble|bundle|package)Release/ }
+    if (wantsRelease && !ksProps['storeFile']) {
+        throw new GradleException('Release keystore missing: create android/keystore.properties (see scripts/make-keystore.sh and docs).')
+    }
+}
